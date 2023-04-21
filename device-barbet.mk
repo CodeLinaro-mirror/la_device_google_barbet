@@ -38,7 +38,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota/launch_with_ven
 
 # Increment the SVN for any official public releases
 PRODUCT_PROPERTY_OVERRIDES += \
-    ro.vendor.build.svn=37
+    ro.vendor.build.svn=41
 
 # Enable watchdog timeout loop breaker.
 PRODUCT_PROPERTY_OVERRIDES += \
@@ -53,7 +53,8 @@ PRODUCT_PROPERTY_OVERRIDES += \
 LOCAL_PATH := device/google/barbet
 
 PRODUCT_SOONG_NAMESPACES += \
-    device/google/barbet
+    device/google/barbet \
+    hardware/qcom/wlan/legacy
 
 PRODUCT_PACKAGES += \
     libtasspkrprot
